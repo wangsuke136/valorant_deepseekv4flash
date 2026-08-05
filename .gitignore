@@ -1,0 +1,8 @@
+# Godot 4 specific
+.godot/
+*.uid
+*.translation
+export_presets.cfg
+
+# OS
+.DS_Store
